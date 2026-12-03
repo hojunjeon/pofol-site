@@ -1,0 +1,13 @@
+{
+  "route": "/resume",
+  "label": "Resume",
+  "pageCount": 5,
+  "imageCount": 7,
+  "brokenImageCount": 0,
+  "requestFailures": [],
+  "artifact": {
+    "path": "C:\\Users\\SSAFY\\Desktop\\pofol-site\\output\\pdf\\jeon-hojun-resume-a4.pdf",
+    "bytes": 11119052,
+    "sha256": "2467766fc957ab3512fbd6bde9b20e87578248b6dad6763926c4a8fe9d97ef6c"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "date_kst": "2026-10-29",
+  "profiles": [
+    {
+      "login": "bchiang7",
+      "followers": 10790,
+      "url": "https://github.com/bchiang7"
+    },
+    {
+      "login": "transitive-bullshit",
+      "followers": 4606,
+      "url": "https://github.com/transitive-bullshit"
+    },
+    {
+      "login": "leerob",
+      "followers": 16310,
+      "url": "https://github.com/leerob"
+    },
+    {
+      "login": "wonny-log",
+      "followers": 451,
+      "url": "https://github.com/wonny-log"
+    },
+    {
+      "login": "tngusmiso",
+      "followers": 177,
+      "url": "https://github.com/tngusmiso"
+    },
+    {
+      "login": "duchangkim",
+      "followers": 12,
+      "url": "https://github.com/duchangkim"
+    },
+    {
+      "login": "yoohyebin",
+      "followers": 40,
+      "url": "https://github.com/yoohyebin"
+    },
+    {
+      "login": "noeulnight",
+      "followers": 61,
+      "url": "https://github.com/noeulnight"
+    }
+  ],
+  "repositories": [
+    {
+      "repository": "bchiang7/v4",
+      "stars": 8291,
+      "forks": 4199,
+      "url": "https://github.com/bchiang7/v4"
+    },
+    {
+      "repository": "transitive-bullshit/nextjs-notion-starter-kit",
+      "stars": 7035,
+      "forks": 5641,
+      "url": "https://github.com/transitive-bullshit/nextjs-notion-starter-kit"
+    },
+    {
+      "repository": "leerob/next-mdx-blog",
+      "stars": 7576,
+      "forks": 1445,
+      "url": "https://github.com/leerob/next-mdx-blog"
+    },
+    {
+      "repository": "tngusmiso/Portfolio-Dev.Suhyun",
+      "stars": 4,
+      "forks": 6,
+      "url": "https://github.com/tngusmiso/Portfolio-Dev.Suhyun"
+    }
+  ],
+  "scores": [
+    {
+      "name": "Brittany Chiang · v4",
+      "kind": "일반 웹사이트",
+      "profile": "bchiang7",
+      "repo": "bchiang7/v4",
+      "repoWeight": 1,
+      "refs": 0,
+      "fit": 15,
+      "view": 10,
+      "url": "https://v4.brittanychiang.com/",
+      "followers": 10790,
+      "stars": 8291,
+      "N": 35,
+      "A": 25,
+      "total": 85
+    },
+    {
+      "name": "Lee Robinson · 현재 사이트·pixo",
+      "kind": "일반 웹사이트",
+      "profile": "leerob",
+      "repo": "leerob/next-mdx-blog",
+      "repoWeight": 0.5,
+      "refs": 0,
+      "fit": 20,
+      "view": 10,
+      "url": "https://leerob.com/pixo",
+      "followers": 16310,
+      "stars": 7576,
+      "N": 35,
+      "A": 12,
+      "total": 77
+    },
+    {
+      "name": "Travis Fischer · 프로젝트 상세",
+      "kind": "공식 설명상 Notion CMS + 별도 웹사이트",
+      "profile": "transitive-bullshit",
+      "repo": "transitive-bullshit/nextjs-notion-starter-kit",
+      "repoWeight": 0.5,
+      "refs": 0,
+      "fit": 15,
+      "view": 10,
+      "url": "https://www.transitivebullsh.it/projects/react-notion-x",
+      "followers": 4606,
+      "stars": 7035,
+      "N": 28,
+      "A": 12,
+      "total": 65
+    },
+    {
+      "name": "임수현",
+      "kind": "Notion 원본 접근 실패 / 본인 GitHub 미러 본문",
+      "profile": "tngusmiso",
+      "repo": "tngusmiso/Portfolio-Dev.Suhyun",
+      "repoWeight": 1,
+      "refs": 2,
+      "fit": 20,
+      "view": 5,
+      "url": "https://github.com/tngusmiso/Portfolio-Dev.Suhyun",
+      "followers": 177,
+      "stars": 4,
+      "N": 18,
+      "A": 15,
+      "total": 58
+    },
+    {
+      "name": "Wonny",
+      "kind": "네이티브 Notion",
+      "profile": "wonny-log",
+      "refs": 1,
+      "fit": 20,
+      "view": 10,
+      "url": "https://wonny-log.notion.site/Wonny-Public-c2f8051bfb574f349406a30d2bc71a45",
+      "followers": 451,
+      "stars": null,
+      "N": 18,
+      "A": 5,
+      "total": 53
+    },
+    {
+      "name": "유혜빈",
+      "kind": "네이티브 Notion",
+      "profile": "yoohyebin",
+      "refs": 0,
+      "fit": 20,
+      "view": 10,
+      "url": "https://hyebin218.notion.site/",
+      "followers": 40,
+      "stars": null,
+      "N": 8,
+      "A": 0,
+      "total": 38
+    },
+    {
+      "name": "김두창",
+      "kind": "네이티브 Notion",
+      "profile": "duchangkim",
+      "refs": 0,
+      "fit": 20,
+      "view": 10,
+      "url": "https://duchang-dev.notion.site/1940bf80dad34d5f9cdb70e6fd6ae453/",
+      "followers": 12,
+      "stars": null,
+      "N": 8,
+      "A": 0,
+      "total": 38
+    },
+    {
+      "name": "임태현",
+      "kind": "Notion 이력서 / 별도 포트폴리오 접근 실패",
+      "profile": "noeulnight",
+      "refs": 0,
+      "fit": 15,
+      "view": 10,
+      "url": "https://limtaehyun.notion.site/64b7d5ef8d2042e7b5d779718534ec39",
+      "followers": 61,
+      "stars": null,
+      "N": 8,
+      "A": 0,
+      "total": 33
+    }
+  ]
+}

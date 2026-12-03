@@ -1,0 +1,287 @@
+{
+  "as_of": "2026-10-29",
+  "scoring": {
+    "authority": 30,
+    "first_party": 30,
+    "specificity": 30,
+    "currency": 10
+  },
+  "sources": [
+    {
+      "id": "H1",
+      "title": "Amazon 채용담당자 이력서 조언",
+      "url": "https://www.aboutamazon.com/news/workplace/amazon-job-application-resume-writing-tips",
+      "family": "recruiter_first_party",
+      "date": "본문 발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        25,
+        5
+      ],
+      "supports": [
+        "직무 관련성",
+        "직접 행동과 성과",
+        "측정 가능한 개선",
+        "간결한 설명"
+      ],
+      "limits": "Amazon 채용담당자의 공개 조언. 모든 항목에 수치를 의무화하지 않는다.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H2",
+      "title": "토스증권 AI Engineer 공개 채용 안내",
+      "url": "https://toss.im/career/job-detail?job_id=7825510003",
+      "family": "employer_first_party",
+      "date": "발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        25,
+        5
+      ],
+      "supports": [
+        "문제와 사용자 맥락",
+        "직접 설계·구현한 부분",
+        "기술 선택과 트레이드오프",
+        "품질 측정·평가",
+        "데이터·운영 신뢰성",
+        "직무상 협업"
+      ],
+      "limits": "금융 AI 직무 안내. 해당 공고 수준의 프로덕션 규모를 신입에게 일괄 요구하지 않는다. 모집 진행 여부 미확인.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H3",
+      "title": "Microsoft Technical interviews",
+      "url": "https://careers.microsoft.com/v2/global/en/hiring-tips/technical-interviewing",
+      "family": "employer_first_party",
+      "date": "발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        25,
+        5
+      ],
+      "supports": [
+        "고객 관점과 문제 분해",
+        "설계 판단",
+        "코딩",
+        "테스트·보안·오류 조건",
+        "AI 모델 평가·프로파일링·최적화"
+      ],
+      "limits": "역할별 예시이며 포트폴리오 형식이나 합격 배점을 공표한 자료는 아니다.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H4",
+      "title": "Atlassian engineering interview handbook",
+      "url": "https://www.atlassian.com/company/careers/resources/interviewing/engineering",
+      "family": "employer_first_party",
+      "date": "발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        25,
+        5
+      ],
+      "supports": [
+        "문제 탐색",
+        "대안과 트레이드오프",
+        "신뢰성·비용 제약",
+        "기술 선택 이유",
+        "사업 명분",
+        "협업·의사소통"
+      ],
+      "limits": "공식 면접 안내이며 전체 시장의 공통 배점이 아니다.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H5",
+      "title": "GitLab Technical Interviews",
+      "url": "https://handbook.gitlab.com/handbook/hiring/interviewing/technical/",
+      "family": "employer_first_party",
+      "date": "2026-08-19 수정",
+      "score_parts": [
+        30,
+        30,
+        25,
+        10
+      ],
+      "supports": [
+        "비동기 의사소통",
+        "기술 지식",
+        "팀원과의 협업",
+        "직무 자격"
+      ],
+      "limits": "공개 안내만 확인. 상세 채점표는 내부 자료라 확인하지 못했다. 별도 India pilot의 절차를 전사 공통으로 보지 않는다.",
+      "score": 95,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H6",
+      "title": "토스 Server Developer (생산성) 공개 채용 안내",
+      "url": "https://toss.im/career/job-detail?job_id=6288478003",
+      "family": "employer_first_party",
+      "date": "발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        25,
+        5
+      ],
+      "supports": [
+        "기여도가 높은 사례",
+        "문제의식·가설·해결 방식·결과",
+        "구체적인 개선 정도",
+        "장애 대응"
+      ],
+      "limits": "H2와 같은 기업 계열의 보완 자료. 독립된 회사 의견으로 중복 집계하지 않는다.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H7",
+      "title": "이직초보 어느 개발자의 이력서 만들기",
+      "url": "https://techblog.woowahan.com/2531/",
+      "family": "named_practitioner",
+      "date": "2017-07-17",
+      "score_parts": [
+        20,
+        30,
+        25,
+        0
+      ],
+      "supports": [
+        "기술·진행·소통 역할",
+        "문제·원인·측정·대안·해결·평가"
+      ],
+      "limits": "채용 검토 경험이 있는 저자의 개인 사례. 우아한형제들 전체의 현행 채용 기준이 아니다.",
+      "score": 75,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "H8",
+      "title": "Amazon SDE III/Sr. SDE Interview Prep",
+      "url": "https://www.amazon.jobs/content/en/how-we-hire/sde-iii-interview-prep",
+      "family": "employer_first_party",
+      "date": "발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        25,
+        5
+      ],
+      "supports": [
+        "결정 이유",
+        "해당 시 수치·데이터",
+        "테스트와 오류 조건",
+        "신뢰성·확장성"
+      ],
+      "limits": "시니어 직무 자료. 경험 규모나 리더십 수준을 첨부 자료 작성자에게 동일하게 요구하지 않는다. H1과 기관 중복.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "M1",
+      "title": "OPM Structured Interviews",
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/",
+      "family": "government_method",
+      "date": "발행일 미표시",
+      "score_parts": [
+        30,
+        30,
+        30,
+        5
+      ],
+      "supports": [
+        "직무 관련 역량",
+        "과거 행동·상황 질문",
+        "일관된 질문과 평가 기준"
+      ],
+      "limits": "면접 설계 원칙에만 사용. 국내 개발자 포트폴리오의 중요도·합격률 근거가 아니다.",
+      "score": 95,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "T1",
+      "title": "vLLM Production Metrics",
+      "url": "https://docs.vllm.ai/en/latest/usage/metrics/",
+      "family": "technical_primary",
+      "date": "발행일 미표시, latest",
+      "score_parts": [
+        30,
+        30,
+        30,
+        5
+      ],
+      "supports": [
+        "TTFT와 전체 요청 지연의 분리",
+        "큐·prefill·decode 시간 분리"
+      ],
+      "limits": "기술 질문의 근거. 해당 프로젝트의 vLLM 버전·설정·측정 결과는 확인하지 않았다.",
+      "score": 95,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "T2",
+      "title": "The ML Test Score",
+      "url": "https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/",
+      "pdf": "https://storage.googleapis.com/gweb-research2023-media/pubtools/4156.pdf",
+      "family": "peer_reviewed",
+      "date": "2017, IEEE Big Data",
+      "score_parts": [
+        30,
+        30,
+        30,
+        0
+      ],
+      "supports": [
+        "데이터 스키마와 입력 테스트",
+        "단순 기준과 비교",
+        "데이터 구간별 품질",
+        "통합·서빙 검증"
+      ],
+      "limits": "ML 운영 준비도 논문. LLM 채용 기준이나 보간 알고리즘의 적합성을 보증하는 자료는 아니다.",
+      "score": 90,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "T3",
+      "title": "NIST AI 600-1 Generative AI Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "family": "government_technical",
+      "date": "2024-07",
+      "score_parts": [
+        30,
+        30,
+        30,
+        10
+      ],
+      "supports": [
+        "경험적 모델 성능 평가",
+        "출력·RAG 근거 확인",
+        "건강·생체정보 노출 위험"
+      ],
+      "limits": "자발적 위험관리 자료. 채용 중요도나 법률상 의무를 증명하지 않는다.",
+      "score": 100,
+      "access": "원문 확인",
+      "as_of": "2026-10-29"
+    }
+  ]
+}

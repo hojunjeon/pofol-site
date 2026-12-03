@@ -1,0 +1,16 @@
+{
+  "topic": "개발자 Notion 포트폴리오 사례와 전호준 포트폴리오 재구성",
+  "date": "2026-10-13",
+  "scope": "실제 공개 개발자 포트폴리오 9개와 사용자 프로젝트 사실 자료; Notion MCP 작성",
+  "worker_axes": [
+    "한국 개발자 실제 사례",
+    "해외 개발자 실제 사례",
+    "개인 역할과 결과의 근거"
+  ],
+  "status": "implemented_and_mcp_readback_verified",
+  "source_count": 9,
+  "unresolved": [
+    "실제 Notion 화면 렌더 미확인",
+    "원본 프로젝트의 실기와 수치를 재측정하지 않음"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "route": "/robotics",
+  "label": "Robotics",
+  "pageCount": 6,
+  "imageCount": 27,
+  "brokenImageCount": 0,
+  "requestFailures": [],
+  "artifact": {
+    "path": "C:\\Users\\SSAFY\\Desktop\\pofol-site\\output\\pdf\\jeon-hojun-robotics-a4.pdf",
+    "bytes": 20757792,
+    "sha256": "1a8bb40411a72af68b354b01b7cde36d10673ee87e8df0434aebafee55f698a1"
+  }
+}

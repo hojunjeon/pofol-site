@@ -1,0 +1,9 @@
+{
+  "topic": "채용 평가 근거에 따른 첨부 AI 서비스 포트폴리오 내용 검토",
+  "date": "2026-10-29",
+  "scope": "첨부 이미지의 텍스트만 평가. 사이트, 기존 프로젝트 기록과 실제 구현을 혼입하지 않음",
+  "worker_axes": ["official_hiring_criteria", "korean_hiring_criteria", "ai_project_evidence"],
+  "status": "complete",
+  "source_count": 12,
+  "unresolved": ["프로젝트 실제 구현·평가 원자료·운영 여부는 요청 범위 밖으로 미검증", "출처 점수와 채용 합격 예측력의 통계적 타당성은 검증하지 않음"]
+}

@@ -1,0 +1,13 @@
+{
+  "route": "/autonomous-driving",
+  "label": "Autonomous Driving",
+  "pageCount": 7,
+  "imageCount": 31,
+  "brokenImageCount": 0,
+  "requestFailures": [],
+  "artifact": {
+    "path": "C:\\Users\\SSAFY\\Desktop\\pofol-site\\output\\pdf\\jeon-hojun-autonomous-driving-a4.pdf",
+    "bytes": 17431145,
+    "sha256": "4406cde631ffa60ecc711980beede0dc937b2ba64d40902f5a48c1946b450a37"
+  }
+}

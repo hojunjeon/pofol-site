@@ -1,0 +1,30 @@
+{
+  "topic": "개발자 프로젝트 포트폴리오 노션 템플릿의 레퍼런스 검증과 재설계",
+  "date_kst": "2026-10-29",
+  "scope": "공개 인지도·자료 확산 지표 확인, 실제 포트폴리오 비교, 점수 기반 반영, 기존 노션 템플릿 수정",
+  "worker_axes": [
+    "국내 노션 포트폴리오와 정체성",
+    "인지도가 확인되는 개발자 사이트",
+    "공개 추천·확산 근거"
+  ],
+  "status": "complete",
+  "source_count": 31,
+  "unresolved": [
+    "원본 노션 방문 수·복제 수",
+    "현재 Travis 배포 내부 구현",
+    "임수현 원본 노션 화면",
+    "실제 모바일 앱과 A4 출력",
+    "KeyFin 원자료·실험 재현"
+  ],
+  "candidate_count": 8,
+  "verification": {
+    "preserved_child_pages": 5,
+    "score_equations": "passed",
+    "citation_syntax": "passed",
+    "template_toggle": "passed",
+    "detail_route_and_return": "passed",
+    "actual_image_and_chart": "passed",
+    "desktop_and_900px": "passed",
+    "viewport_restored": true
+  }
+}

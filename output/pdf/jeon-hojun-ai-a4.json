@@ -1,0 +1,13 @@
+{
+  "route": "/ai",
+  "label": "AI",
+  "pageCount": 11,
+  "imageCount": 41,
+  "brokenImageCount": 0,
+  "requestFailures": [],
+  "artifact": {
+    "path": "C:\\Users\\SSAFY\\Desktop\\pofol-site\\output\\pdf\\jeon-hojun-ai-a4.pdf",
+    "bytes": 15770269,
+    "sha256": "37084ee9e4c2a731117dd314ae60e5247c4c20448f7ddf7a4afa598ec1897933"
+  }
+}
